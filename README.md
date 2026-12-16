@@ -26,4 +26,16 @@ For this project, I will run two testing trials, one for our two models (gemma-4
 3. Calculate accuracy scores for all six training jobs and compare them to obtain the accuracy improvements, unlearned example frequencies and root cause frequencies.
 4. Build a couple charts describing the last three.
 
-5. 
+Once we have these metrics, we can compare each of the methods' performance on each model to gain a sense of both how well each method works and how well they generalize.
+
+## 3. Evaluation
+To evaluate the performance of each metric, we simply compare our baseline (no diagnostics) fine-tuned models to the models that were fine tuned using one of the methods.
+Performance will be evaluated on the generated evaluation dataset (step 1 in methods) using accuracy.
+The frequency of each diagnostic problem will be determined by comparing the baseline models to the non-baseline ones. If a training example remained unlearned by the base model but was successfully learned by a model that used a fix, we will assign the corresponding problem to that example.
+
+## 4. Results
+## 5. Discussion
+## 6. Conclusion
+gonna have to run this bad boy first ay?
+
+6. 
