@@ -1,0 +1,1 @@
+{"name": "full", "alg4": true, "alg5": true, "epochs": [{"epoch": 1, "train_loss": 1.6409742694430882, "val_loss": 1.4573374676704407}, {"epoch": 2, "train_loss": 0.6917579615778393, "val_loss": 1.6939850044250488}], "resample_events": [], "skipped_steps": 0, "chosen_epochs": 1, "steps": 450, "minutes": 6.0}

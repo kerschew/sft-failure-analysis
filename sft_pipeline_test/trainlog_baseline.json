@@ -1,0 +1,1 @@
+{"name": "baseline", "alg4": false, "alg5": false, "epochs": [{"epoch": 1, "train_loss": 1.5568005453215705}, {"epoch": 2, "train_loss": 0.6934990016081267}], "resample_events": [], "skipped_steps": 0, "chosen_epochs": 2, "steps": 450, "minutes": 5.3}

@@ -1,0 +1,1 @@
+{"name": "fix3", "alg4": true, "alg5": false, "epochs": [{"epoch": 1, "train_loss": 1.643347949186961}], "resample_events": [], "skipped_steps": 0, "chosen_epochs": 1, "steps": 225, "minutes": 3.0}
