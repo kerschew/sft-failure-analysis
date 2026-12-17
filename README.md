@@ -1,4 +1,8 @@
 # A Live Test of the Unlearned Sample Processing Pipeline
+
+[Video Link](https://drive.google.com/file/d/1RHJfGJqCHS24HN_ZP_YLPGml8qYWkZ2i/view?usp=sharing)
+
+
 ## 1. Purpose
 The goal of this project is to test the SFT diagnostic pipeline from ["Why Supervised Fine-Tuning Fails to Learn: A Systematic Study of Incomplete Learning in Large Language Models"](https://aclanthology.org/2026.acl-long.1393.pdf) on a model used by the paper ([Llama 2](https://huggingface.co/meta-llama/Llama-2-7b)) and a new model unused by it ([google/gemma-4-E2B](https://huggingface.co/google/gemma-4-E2B)). To see the effects of model size, I will also be using [Smollm2 1.7B](https://huggingface.co/collections/HuggingFaceTB/smollm2).
 The pipeline is designed to lower the rate of unlearned fine-tuning training examples (i.e. examples the model fails after training is finished) by addressing five potential root causes:
