@@ -1,6 +1,6 @@
 # A Live Test of the Unlearned Sample Processing Pipeline
 ## 1. Purpose
-The goal of this project is to test the SFT diagnostic pipeline from ["Why Supervised Fine-Tuning Fails to Learn: A Systematic Study of Incomplete Learning in Large Language Models"](https://aclanthology.org/2026.acl-long.1393.pdf) on a model used by the paper ([Llama 2](https://huggingface.co/meta-llama/Llama-2-7b)) and a new model unused by it ([google/gemma-4-E2B](https://huggingface.co/google/gemma-4-E2B)).
+The goal of this project is to test the SFT diagnostic pipeline from ["Why Supervised Fine-Tuning Fails to Learn: A Systematic Study of Incomplete Learning in Large Language Models"](https://aclanthology.org/2026.acl-long.1393.pdf) on a model used by the paper ([Llama 2](https://huggingface.co/meta-llama/Llama-2-7b)) and a new model unused by it ([google/gemma-4-E2B](https://huggingface.co/google/gemma-4-E2B)). To see the effects of model size, I will also be using [Smollm2 1.7B](https://huggingface.co/collections/HuggingFaceTB/smollm2).
 The pipeline is designed to lower the rate of unlearned fine-tuning training examples (i.e. examples the model fails after training is finished) by addressing five potential root causes:
 
 1. **Incomplete Pre-Training:** Model isn't adequately pre-trained to understand the fine-tuning example
@@ -12,7 +12,7 @@ The pipeline is designed to lower the rate of unlearned fine-tuning training exa
 Each of these root causes has an algorithm designed specifically to address them, which the authors use to test the prevalence of each root cause and how much each of their fixes help.
 As SFT becomes increasingly relevant to AI development and increasingly demanding of data & compute, methods that make the process more data-efficient (like the ones in this paper) are highly relevant. By the authors' estimate, each fine-tuning dataset leaves about 15% of its examples unlearned, and even reducing this figure down to 10% would provide a lot of value to AI developers.
 
-To see how well the pipeline generalizes, I will attempt to reproduce several results from the paper for both a:
+To see how well the pipeline generalizes, I will attempt to reproduce several results from the paper for both:
 
 * The frequencies of each root cause among unlearned examples (Table 10)
 * The accuracy improvements of each algorithm, relative to a base fine-tuning process that doesn't use the pipeline at all (Tables 1 & 2, most of section 4)
